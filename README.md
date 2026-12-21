@@ -1,3 +1,5 @@
+<img width="950" height="238" alt="28252-crop0_29_1000_279-fstfwqxw-v4" src="https://github.com/user-attachments/assets/343e0d5f-3787-40b2-bd48-acc4bb7cd3e2" />
+
 # Vitapsych-beta-0.1
 (fnf psych engine for the ps vita) as simple as that 
 PsychVita
@@ -113,4 +115,5 @@ tests/      unit tests, the end-to-end smoke test, stand-in SDL headers for mach
 tools/      demo mod and art generators, desktop build script, mod folder checker
 ```
 License
-No license has been chosen yet. Until you add one, the default copyright rules apply.
+Copyright for ninjamuffin also shadow mario and Riveren. (funkin devs, psych engine crew and of course dezpoolcfw for vibe coding this)
+<img width="590" height="338" alt="images" src="https://github.com/user-attachments/assets/199cf6b9-2649-4b0f-a83a-d767b4e45eb5" />
