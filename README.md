@@ -116,4 +116,5 @@ tools/      demo mod and art generators, desktop build script, mod folder checke
 ```
 License
 Copyright for ninjamuffin also shadow mario and Riveren. (funkin devs, psych engine crew and of course dezpoolcfw for vibe coding this)
+
 <img width="590" height="338" alt="images" src="https://github.com/user-attachments/assets/199cf6b9-2649-4b0f-a83a-d767b4e45eb5" />
